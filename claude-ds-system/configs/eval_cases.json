@@ -1,0 +1,16 @@
+[
+  {
+    "id": "features_001",
+    "task": "feature_generation",
+    "input": "Generate session features for purchase propensity.",
+    "expected_keywords": ["session", "window", "leakage", "add_to_cart"],
+    "prohibited_keywords": ["after purchase", "future purchase"]
+  },
+  {
+    "id": "kg_001",
+    "task": "kg_extraction",
+    "input": "Extract triples from furniture text.",
+    "expected_keywords": ["COMPLEMENTS", "HAS_STYLE", "confidence"],
+    "prohibited_keywords": ["guaranteed", "always"]
+  }
+]
